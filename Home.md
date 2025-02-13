@@ -1,10 +1,5 @@
 Welcome to the Rcalculator wiki!
 
-
-Here’s a brief explanation of your GPA Calculator in your style:  
-
----  
-
 GPA Calculator – By Rushma.K  
 
 I have developed a simple yet effective GPA Calculator to help students easily compute their academic performance. This tool allows users to enter the number of subjects, assign grades, and input credit values to calculate their Grade Point Average (GPA).  
